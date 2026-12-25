@@ -1,7 +1,7 @@
 {
   "name": "DS EFX LIVE PAD",
   "short_name": "DS EFX PAD",
-  "description": "Ambient Pad Synthesizer, Granular FX, Sample Hub & 88-Key Landscape Piano",
+  "description": "100% Offline Ambient Pad Synth, Granular FX, 88-Key Piano & Web MIDI Controller",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

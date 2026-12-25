@@ -1,17 +1,14 @@
-DS EFX LIVE PAD — Paket PWA Siap Install
-========================================
+DS EFX LIVE PAD — PWA 100% OFFLINE + WEB MIDI
+=============================================
 
-Isi Paket:
-- index.html          : Aplikasi utama (Live Pad + Piano 88 Tuts + EFX + Generator WAV + AI Prompt)
-- manifest.json       : Konfigurasi PWA (nama, tema gelap, mode standalone, ikon)
-- service-worker.js   : Caching offline-first untuk aplikasi inti
-- icons/icon-192.png  : Ikon aplikasi 192x192
-- icons/icon-512.png  : Ikon aplikasi 512x512
+Keunggulan Versi Ini:
+- 100% Tanpa CDN Eksternal: semua CSS, logo, sintetis Web Audio, Piano 88 Tuts,
+  generator WAV, dan EFX berjalan penuh tanpa internet!
+- Mendukung Pad Fisik & Keyboard MIDI (Web MIDI API) di Chrome/Edge (Android USB OTG & PC).
+  Klik tombol "MIDI: OFF" -> colokkan MIDI pad -> gunakan "Learn Pad" untuk memetakan pad asli!
 
-Cara Deploy Gratis & Install ke HP:
-1. Ekstrak file zip ini ke satu folder.
-2. Buka Netlify Drop (https://app.netlify.com/drop) atau upload folder ke GitHub Pages / Vercel.
-3. Setelah mendapatkan URL https://..., buka URL tersebut di browser HP:
-   - Android (Chrome): Ketuk menu titik tiga (⋮) -> "Install app" / "Tambahkan ke layar utama".
-   - iPhone (Safari) : Ketuk tombol Share (ikon kotak panah atas) -> "Add to Home Screen".
-4. Ikon "DS EFX PAD" akan muncul di layar utama dan bisa dibuka layar penuh seperti aplikasi native.
+Cara Install di Android / Jadikan APK:
+1. Ekstrak semua file ke folder root repositori GitHub kamu (ganti file lama jika ada).
+2. Aktifkan GitHub Pages (Settings -> Pages -> Branch: main).
+3. Buka tautan https://<username>.github.io/<repo>/ di Chrome Android -> "Install app".
+   (Atau masukkan tautan itu ke https://www.pwabuilder.com -> Package for Android -> download .apk).
